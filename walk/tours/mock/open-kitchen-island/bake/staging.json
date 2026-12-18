@@ -1,0 +1,312 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "furniture-1",
+      "origin": "default-furniture",
+      "type": "counter-stool",
+      "position": {
+        "x": 1.3904,
+        "y": 3.0032
+      },
+      "rotation": 180,
+      "room": "kitchen"
+    },
+    {
+      "id": "furniture-2",
+      "origin": "default-furniture",
+      "type": "counter-stool",
+      "position": {
+        "x": 2,
+        "y": 3.0032
+      },
+      "rotation": 180,
+      "room": "kitchen"
+    },
+    {
+      "id": "furniture-3",
+      "origin": "default-furniture",
+      "type": "counter-stool",
+      "position": {
+        "x": 2.6096,
+        "y": 3.0032
+      },
+      "rotation": 180,
+      "room": "kitchen"
+    },
+    {
+      "id": "furniture-4",
+      "origin": "default-furniture",
+      "type": "dining-table",
+      "position": {
+        "x": 5,
+        "y": 2.5
+      },
+      "rotation": 0,
+      "room": "dining"
+    },
+    {
+      "id": "furniture-5",
+      "origin": "default-furniture",
+      "type": "dining-chair",
+      "position": {
+        "x": 4.5428,
+        "y": 1.7507
+      },
+      "rotation": 0,
+      "room": "dining"
+    },
+    {
+      "id": "furniture-6",
+      "origin": "default-furniture",
+      "type": "dining-chair",
+      "position": {
+        "x": 4.5428,
+        "y": 3.2493
+      },
+      "rotation": 180,
+      "room": "dining"
+    },
+    {
+      "id": "furniture-7",
+      "origin": "default-furniture",
+      "type": "dining-chair",
+      "position": {
+        "x": 5.4572,
+        "y": 1.7507
+      },
+      "rotation": 0,
+      "room": "dining"
+    },
+    {
+      "id": "furniture-8",
+      "origin": "default-furniture",
+      "type": "dining-chair",
+      "position": {
+        "x": 5.4572,
+        "y": 3.2493
+      },
+      "rotation": 180,
+      "room": "dining"
+    },
+    {
+      "id": "furniture-9",
+      "origin": "default-furniture",
+      "type": "dining-chair",
+      "position": {
+        "x": 3.8189,
+        "y": 2.5
+      },
+      "rotation": 270,
+      "room": "dining"
+    },
+    {
+      "id": "furniture-10",
+      "origin": "default-furniture",
+      "type": "dining-chair",
+      "position": {
+        "x": 6.1811,
+        "y": 2.5
+      },
+      "rotation": 90,
+      "room": "dining"
+    },
+    {
+      "id": "furniture-11",
+      "origin": "default-furniture",
+      "type": "sofa",
+      "position": {
+        "x": 8.25,
+        "y": 0.5572
+      },
+      "rotation": 0,
+      "room": "living"
+    },
+    {
+      "id": "furniture-12",
+      "origin": "default-furniture",
+      "type": "coffee-table",
+      "position": {
+        "x": 8.25,
+        "y": 1.7764
+      },
+      "rotation": 0,
+      "room": "living"
+    },
+    {
+      "id": "furniture-13",
+      "origin": "default-furniture",
+      "type": "armchair",
+      "position": {
+        "x": 8.25,
+        "y": 2.9702
+      },
+      "rotation": 180,
+      "room": "living"
+    },
+    {
+      "id": "furniture-14",
+      "origin": "default-furniture",
+      "type": "plant",
+      "position": {
+        "x": 9.4682,
+        "y": 4.4682
+      },
+      "rotation": 180,
+      "room": "living"
+    },
+    {
+      "id": "furniture-15",
+      "origin": "default-furniture",
+      "type": "bed",
+      "position": {
+        "x": 8.15,
+        "y": 6.884
+      },
+      "rotation": 180,
+      "size": {
+        "width": 1.4478,
+        "depth": 2.032
+      },
+      "room": "bedroom"
+    },
+    {
+      "id": "furniture-16",
+      "origin": "default-furniture",
+      "type": "nightstand",
+      "position": {
+        "x": 9.1787,
+        "y": 7.6968
+      },
+      "rotation": 180,
+      "room": "bedroom"
+    },
+    {
+      "id": "furniture-17",
+      "origin": "default-furniture",
+      "type": "nightstand",
+      "position": {
+        "x": 7.1213,
+        "y": 7.6968
+      },
+      "rotation": 180,
+      "room": "bedroom"
+    },
+    {
+      "id": "decor-1",
+      "origin": "default-decor",
+      "type": "painting",
+      "rotation": 180,
+      "room": "dining",
+      "position": {
+        "x": 4.65,
+        "y": 4.88
+      },
+      "size": {
+        "width": 1.08
+      }
+    },
+    {
+      "id": "decor-2",
+      "origin": "default-decor",
+      "type": "rug",
+      "rotation": 0,
+      "room": "living",
+      "position": {
+        "x": 8.25,
+        "y": 1.7764
+      }
+    },
+    {
+      "id": "decor-3",
+      "origin": "default-decor",
+      "type": "painting",
+      "rotation": 0,
+      "room": "living",
+      "position": {
+        "x": 8.25,
+        "y": 0.12
+      },
+      "elevation": 1.0668,
+      "size": {
+        "width": 1.4
+      }
+    },
+    {
+      "id": "decor-4",
+      "origin": "default-decor",
+      "type": "painting",
+      "rotation": 180,
+      "room": "hall",
+      "position": {
+        "x": 1.5,
+        "y": 7.88
+      },
+      "size": {
+        "width": 1.125
+      }
+    },
+    {
+      "id": "decor-5",
+      "origin": "default-decor",
+      "type": "rug",
+      "rotation": 180,
+      "room": "bedroom",
+      "position": {
+        "x": 8.15,
+        "y": 6.4032
+      }
+    },
+    {
+      "id": "decor-6",
+      "origin": "default-decor",
+      "type": "painting",
+      "rotation": 180,
+      "room": "bedroom",
+      "position": {
+        "x": 8.15,
+        "y": 7.88
+      },
+      "elevation": 1.3462,
+      "size": {
+        "width": 0.9652
+      }
+    },
+    {
+      "id": "decor-7",
+      "origin": "default-decor",
+      "type": "vase",
+      "rotation": 0,
+      "room": "kitchen",
+      "position": {
+        "x": 2,
+        "y": 2.3
+      },
+      "elevation": 0.91
+    },
+    {
+      "id": "decor-8",
+      "origin": "default-decor",
+      "type": "vase",
+      "rotation": 0,
+      "room": "dining",
+      "position": {
+        "x": 5,
+        "y": 2.5
+      },
+      "elevation": 0.762
+    },
+    {
+      "id": "decor-9",
+      "origin": "default-decor",
+      "type": "vase",
+      "rotation": 0,
+      "room": "living",
+      "position": {
+        "x": 8.25,
+        "y": 1.7764
+      },
+      "elevation": 0.4318
+    }
+  ]
+}

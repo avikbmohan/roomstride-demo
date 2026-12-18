@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>RoomStride: walk through a floor plan in your browser</title>
+    <meta
+      name="description"
+      content="RoomStride turns a floor plan into a furnished 3D tour you walk through in a browser, on a computer or a phone. Try it with an imaginary floor plan."
+    />
+    <style>
+      :root {
+        --ground: #f4f1ec;
+        --card: #fff;
+        --ink: #1d2430;
+        --quiet: #5a6272;
+        --accent: #a8522a;
+        color-scheme: light dark;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --ground: #111;
+          --card: #1a1f2a;
+          --ink: #eef1f6;
+          --quiet: #a5adbb;
+          --accent: #f09a68;
+        }
+      }
+      body {
+        margin: 0;
+        padding: clamp(32px, 9vh, 96px) max(20px, env(safe-area-inset-left, 0px)) 48px;
+        background: var(--ground);
+        color: var(--ink);
+        font: 17px/1.5 Georgia, "Times New Roman", serif;
+      }
+      main {
+        max-width: 560px;
+        margin: 0 auto;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: clamp(30px, 6vw, 42px);
+        line-height: 1.15;
+        text-wrap: balance;
+      }
+      p {
+        margin: 0 0 16px;
+      }
+      ul {
+        margin: 32px 0;
+        padding: 0;
+        list-style: none;
+        display: grid;
+        gap: 12px;
+      }
+      li {
+        padding: 18px 22px 22px;
+        border-radius: 14px;
+        background: var(--card);
+      }
+      li h2 {
+        margin: 0;
+        font-size: 20px;
+      }
+      li p {
+        margin: 0 0 14px;
+      }
+      li a {
+        display: inline-block;
+        margin: 4px 6px 0 0;
+        padding: 8px 16px;
+        border: 1px solid var(--accent);
+        border-radius: 10px;
+        color: var(--accent);
+        text-decoration: none;
+      }
+      li a.walk {
+        background: var(--accent);
+        color: var(--card);
+      }
+      li a:hover {
+        text-decoration: underline;
+      }
+      li a:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 2px;
+      }
+      .quiet {
+        color: var(--quiet);
+        font-size: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Walk through a floor plan before you visit</h1>
+      <p>
+        RoomStride turns a floor plan into a furnished 3D tour that runs in your browser, on a
+        computer or a phone. Pick a floor plan:
+      </p>
+      <ul>
+        <li>
+          <h2>Two bedrooms</h2>
+          <p>Two baths, and a hallway that turns at an angle</p>
+          <a class="walk" href="walk/?tour=tours/mock/two-bed-angled-hallway/tour.json">Walk it in 3D</a>
+          <a href="edit/?plan=two-bed-angled-hallway">Edit the floor plan</a>
+        </li>
+        <li>
+          <h2>One bedroom with a balcony</h2>
+          <p>Living and dining in one long room, beside a balcony</p>
+          <a class="walk" href="walk/?tour=tours/mock/living-dining-balcony/tour.json">Walk it in 3D</a>
+          <a href="edit/?plan=living-dining-balcony">Edit the floor plan</a>
+        </li>
+        <li>
+          <h2>One bedroom with an island kitchen</h2>
+          <p>An open kitchen, dining and living room</p>
+          <a class="walk" href="walk/?tour=tours/mock/open-kitchen-island/tour.json">Walk it in 3D</a>
+          <a href="edit/?plan=open-kitchen-island">Edit the floor plan</a>
+        </li>
+      </ul>
+      <p>
+        Behind the tours is a <a href="dashboard/">pipeline dashboard</a>: it traces a floor plan,
+        bakes its tour and shares it. Try it on the same imaginary floor plans.
+      </p>
+      <p class="quiet">
+        These floor plans are imaginary. Editing works best on a computer or a tablet. Your edits
+        aren’t saved, and don’t change the 3D tour.
+      </p>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "fingerprint": "552e25a9",
+  "width": 1024,
+  "height": 892,
+  "day": {
+    "asset": "day.png",
+    "scale": 1.910251259803772
+  },
+  "night": {
+    "asset": "night.png",
+    "scale": 2.818189859390259
+  }
+}

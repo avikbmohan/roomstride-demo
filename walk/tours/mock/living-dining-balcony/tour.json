@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "name": "One bedroom with a balcony",
+  "layout": "layout.json",
+  "lighting": "bake/lighting.json",
+  "staging": "bake/staging.json"
+}

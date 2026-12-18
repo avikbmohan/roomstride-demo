@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    
+    <title>Tour</title>
+    <style>:root{--hud:#ffffffdb;--ink:#1d2430;--accent:#c46a3a;--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light}@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--hud:#141821d1;--ink:#eef1f6;--accent:#f09a68;--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark}}:root[data-theme=dark]{--hud:#141821d1;--ink:#eef1f6;--accent:#f09a68;--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark}html,body{height:100%;color:var(--ink);touch-action:none;background:#111;margin:0;font:15px/1.4 Georgia,Times New Roman,serif;overflow:hidden}#view{left:0;top:var(--top,0px);display:block;position:fixed}.hud{background:var(--hud);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-radius:10px;padding:8px 14px;position:fixed}#room{bottom:calc(var(--bot,0px) + 12px + env(safe-area-inset-bottom,0px));left:calc(12px + env(safe-area-inset-left,0px));font-size:17px}#room:empty{display:none}#map{top:calc(var(--top,0px) + 12px + env(safe-area-inset-top,0px));left:calc(12px + env(safe-area-inset-left,0px));pointer-events:none;position:fixed}#tooltips{top:calc(var(--top,0px) + 12px + env(safe-area-inset-top,0px));right:calc(12px + env(safe-area-inset-right,0px));text-align:center;flex-direction:column;gap:8px;display:flex;position:fixed}#tooltips .hud{position:static}#tooltips button:after{content:attr(data-other);visibility:hidden;height:0;display:block;overflow:hidden}#tooltips button{cursor:pointer;color:var(--ink);font:inherit;border:0}#dot{left:50%;top:var(--mid,50%);opacity:.6;pointer-events:none;background:#fff;border-radius:50%;width:4px;height:4px;margin:-2px;position:fixed}#intro{cursor:pointer;background:#0a0e168c;justify-content:center;align-items:center;display:flex;position:fixed;inset:0}#intro[hidden]{display:none}#intro.loading{cursor:default}#prompt{align-items:center;display:grid}#prompt[hidden]{display:none}#prompt>p{grid-area:1/1}#intro.loading #begin,#intro:not(.loading) #wait{visibility:hidden}#intro>div{background:var(--hud);text-align:center;border-radius:14px;max-width:360px;margin:16px;padding:22px 28px}#intro h1{margin:0 0 8px;font-size:22px}#intro p{margin:6px 0}#intro b{color:var(--accent)}#controls{text-align:left}#controls ul{margin:6px 0;padding-left:20px}</style>
+    <script type="module" crossorigin src="./assets/index-B0W2z0iW.js"></script>
+  </head>
+  <body>
+    <div id="room" class="hud"></div>
+    <div id="tooltips">
+      <button id="night" class="hud" type="button" hidden></button>
+      <button id="lengths" class="hud" type="button" hidden></button>
+      <button id="camera" class="hud" type="button" hidden></button>
+      <div id="sprint" class="hud" hidden>Press Shift to sprint!</div>
+    </div>
+    <div id="dot"></div>
+    <canvas id="map"></canvas>
+    <div id="intro" class="loading">
+      <div>
+        <h1 id="title">Loading tour…</h1>
+        <div id="prompt">
+          <p id="wait">Loading the rooms and their light…</p>
+          <p id="begin"><b>Click or tap</b> to start walking.</p>
+        </div>
+        <div id="controls">
+          <ul>
+            <li>W A S D or arrows to move</li>
+            <li>Shift to run</li>
+            <li>Mouse to look (if the mouse doesn’t lock, hold the mouse button and drag)</li>
+          </ul>
+          <p>On a phone:</p>
+          <ul>
+            <li>Left thumb to move</li>
+            <li>Right thumb to look</li>
+          </ul>
+        </div>
+      </div>
+    </div></body>
+</html>

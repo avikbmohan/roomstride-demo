@@ -1,0 +1,352 @@
+{
+  "version": 2,
+  "name": "Mock 1 bed: open kitchen with an island, dining and living",
+  "planTransform": {
+    "scale": 40,
+    "rotation": 0,
+    "offset": {
+      "x": 60,
+      "y": 60
+    }
+  },
+  "nodes": [
+    {
+      "id": "n1",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "n2",
+      "x": 10,
+      "y": 0
+    },
+    {
+      "id": "n3",
+      "x": 10,
+      "y": 5
+    },
+    {
+      "id": "n4",
+      "x": 10,
+      "y": 8
+    },
+    {
+      "id": "n5",
+      "x": 6,
+      "y": 8
+    },
+    {
+      "id": "n6",
+      "x": 3,
+      "y": 8
+    },
+    {
+      "id": "n7",
+      "x": 0,
+      "y": 8
+    },
+    {
+      "id": "n8",
+      "x": 0,
+      "y": 5
+    },
+    {
+      "id": "n9",
+      "x": 3,
+      "y": 5
+    },
+    {
+      "id": "n10",
+      "x": 6,
+      "y": 5
+    }
+  ],
+  "walls": [
+    {
+      "id": "w1",
+      "a": "n1",
+      "b": "n2",
+      "kind": "wall",
+      "t": 0.2
+    },
+    {
+      "id": "w2",
+      "a": "n2",
+      "b": "n3",
+      "kind": "wall",
+      "t": 0.2
+    },
+    {
+      "id": "w3",
+      "a": "n3",
+      "b": "n4",
+      "kind": "wall",
+      "t": 0.2
+    },
+    {
+      "id": "w4",
+      "a": "n4",
+      "b": "n5",
+      "kind": "wall",
+      "t": 0.2
+    },
+    {
+      "id": "w5",
+      "a": "n5",
+      "b": "n6",
+      "kind": "wall",
+      "t": 0.2
+    },
+    {
+      "id": "w6",
+      "a": "n6",
+      "b": "n7",
+      "kind": "wall",
+      "t": 0.2
+    },
+    {
+      "id": "w7",
+      "a": "n7",
+      "b": "n8",
+      "kind": "wall",
+      "t": 0.2
+    },
+    {
+      "id": "w8",
+      "a": "n8",
+      "b": "n1",
+      "kind": "wall",
+      "t": 0.2
+    },
+    {
+      "id": "w9",
+      "a": "n8",
+      "b": "n9",
+      "kind": "wall",
+      "t": 0.2
+    },
+    {
+      "id": "w10",
+      "a": "n9",
+      "b": "n10",
+      "kind": "wall",
+      "t": 0.2
+    },
+    {
+      "id": "w11",
+      "a": "n10",
+      "b": "n3",
+      "kind": "wall",
+      "t": 0.2
+    },
+    {
+      "id": "w12",
+      "a": "n9",
+      "b": "n6",
+      "kind": "wall",
+      "t": 0.2
+    },
+    {
+      "id": "w13",
+      "a": "n10",
+      "b": "n5",
+      "kind": "wall",
+      "t": 0.2
+    }
+  ],
+  "openings": [
+    {
+      "id": "dining-window",
+      "wall": "w1",
+      "at": 5.5,
+      "w": 2,
+      "type": "window",
+      "sill": 0.6
+    },
+    {
+      "id": "living-window",
+      "wall": "w2",
+      "at": 2.5,
+      "w": 1.8,
+      "type": "window"
+    },
+    {
+      "id": "bedroom-window",
+      "wall": "w3",
+      "at": 1.5,
+      "w": 1.2,
+      "type": "window"
+    },
+    {
+      "id": "entry-door",
+      "wall": "w7",
+      "at": 1.5,
+      "w": 0.95,
+      "type": "entry",
+      "hinge": "a",
+      "swing": "right"
+    },
+    {
+      "id": "hall-opening",
+      "wall": "w9",
+      "at": 1.5,
+      "w": 1.4,
+      "type": "opening"
+    },
+    {
+      "id": "bath-door",
+      "wall": "w12",
+      "at": 0.6,
+      "w": 0.75,
+      "type": "door",
+      "hinge": "a",
+      "swing": "left"
+    },
+    {
+      "id": "bedroom-door",
+      "wall": "w11",
+      "at": 1.0,
+      "w": 0.8,
+      "type": "door",
+      "hinge": "a",
+      "swing": "right"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "kitchen",
+      "name": "Kitchen",
+      "type": "kitchen",
+      "seed": {
+        "x": 1.8,
+        "y": 2.5
+      }
+    },
+    {
+      "id": "dining",
+      "name": "Dining",
+      "type": "dining",
+      "seed": {
+        "x": 5,
+        "y": 2.5
+      }
+    },
+    {
+      "id": "living",
+      "name": "Living",
+      "type": "living",
+      "seed": {
+        "x": 8.2,
+        "y": 2.5
+      }
+    },
+    {
+      "id": "hall",
+      "name": "Entry",
+      "type": "entry",
+      "seed": {
+        "x": 1.5,
+        "y": 6.5
+      }
+    },
+    {
+      "id": "bath",
+      "name": "Bath",
+      "type": "bath",
+      "seed": {
+        "x": 4.5,
+        "y": 6.5
+      }
+    },
+    {
+      "id": "bedroom",
+      "name": "Bedroom",
+      "type": "bedroom",
+      "seed": {
+        "x": 8,
+        "y": 6.5
+      }
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "f-fridge",
+      "type": "fridge",
+      "position": {
+        "x": 0.525,
+        "y": 0.5
+      },
+      "rotation": 0
+    },
+    {
+      "id": "f-counter",
+      "type": "counter",
+      "position": {
+        "x": 2.2,
+        "y": 0.415
+      },
+      "rotation": 0
+    },
+    {
+      "id": "f-sink",
+      "type": "sink",
+      "position": {
+        "x": 2.2,
+        "y": 0.4
+      },
+      "rotation": 0
+    },
+    {
+      "id": "f-island",
+      "type": "island",
+      "position": {
+        "x": 2,
+        "y": 2.3
+      },
+      "rotation": 0,
+      "size": {
+        "width": 2.2,
+        "depth": 1
+      }
+    },
+    {
+      "id": "f-pendant",
+      "type": "pendant",
+      "position": {
+        "x": 5,
+        "y": 2.5
+      },
+      "rotation": 0
+    },
+    {
+      "id": "f-tub",
+      "type": "tub",
+      "position": {
+        "x": 4.5,
+        "y": 7.52
+      },
+      "rotation": 180
+    },
+    {
+      "id": "f-toilet",
+      "type": "toilet",
+      "position": {
+        "x": 5.55,
+        "y": 5.9
+      },
+      "rotation": 90
+    },
+    {
+      "id": "f-vanity",
+      "type": "vanity",
+      "position": {
+        "x": 4.6,
+        "y": 5.375
+      },
+      "rotation": 0
+    }
+  ],
+  "notes": {
+    "ceilingHeight": 2.74
+  }
+}

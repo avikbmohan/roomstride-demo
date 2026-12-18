@@ -1,0 +1,254 @@
+{
+  "version": 2,
+  "name": "Mock 2 bed: angled hallway and shaft box",
+  "planTransform": { "scale": 40, "rotation": 0, "offset": { "x": 60, "y": 60 } },
+  "nodes": [
+    { "id": "n1", "x": 0, "y": 0 },
+    { "id": "n2", "x": 6.2, "y": 0 },
+    { "id": "n3", "x": 11, "y": 0 },
+    { "id": "n4", "x": 11, "y": 3.4 },
+    { "id": "n5", "x": 11, "y": 5.6 },
+    { "id": "n6", "x": 11, "y": 6.4 },
+    { "id": "n7", "x": 11, "y": 9.4 },
+    { "id": "n8", "x": 6.5, "y": 9.4 },
+    { "id": "n9", "x": 5, "y": 9.4 },
+    { "id": "n10", "x": 3, "y": 9.4 },
+    { "id": "n11", "x": 0, "y": 9.4 },
+    { "id": "n12", "x": 0, "y": 4.6 },
+    { "id": "n13", "x": 3, "y": 4.6 },
+    { "id": "n14", "x": 5, "y": 4.6 },
+    { "id": "n15", "x": 6.2, "y": 3.4 },
+    { "id": "n16", "x": 8.1, "y": 3.4 },
+    { "id": "n17", "x": 9.2, "y": 3.4 },
+    { "id": "n18", "x": 6.5, "y": 5 },
+    { "id": "n19", "x": 6.05, "y": 5 },
+    { "id": "n20", "x": 6.05, "y": 5.6 },
+    { "id": "n21", "x": 6.5, "y": 5.6 },
+    { "id": "n22", "x": 9.2, "y": 5.6 },
+    { "id": "n23", "x": 6.5, "y": 6.4 },
+    { "id": "n24", "x": 3, "y": 7 },
+    { "id": "n25", "x": 5, "y": 7 }
+  ],
+  "walls": [
+    { "id": "w1", "a": "n1", "b": "n2", "kind": "wall", "t": 0.2 },
+    { "id": "w2", "a": "n2", "b": "n3", "kind": "wall", "t": 0.2 },
+    { "id": "w3", "a": "n3", "b": "n4", "kind": "wall", "t": 0.2 },
+    { "id": "w4", "a": "n4", "b": "n5", "kind": "wall", "t": 0.2 },
+    { "id": "w5", "a": "n5", "b": "n6", "kind": "wall", "t": 0.2 },
+    { "id": "w6", "a": "n6", "b": "n7", "kind": "wall", "t": 0.2 },
+    { "id": "w7", "a": "n7", "b": "n8", "kind": "wall", "t": 0.2 },
+    { "id": "w8", "a": "n8", "b": "n9", "kind": "wall", "t": 0.2 },
+    { "id": "w9", "a": "n9", "b": "n10", "kind": "wall", "t": 0.2 },
+    { "id": "w10", "a": "n10", "b": "n11", "kind": "wall", "t": 0.2 },
+    { "id": "w11", "a": "n11", "b": "n12", "kind": "wall", "t": 0.2 },
+    { "id": "w12", "a": "n12", "b": "n1", "kind": "wall", "t": 0.2 },
+    { "id": "w13", "a": "n12", "b": "n13", "kind": "wall", "t": 0.12 },
+    { "id": "w14", "a": "n13", "b": "n14", "kind": "wall", "t": 0.12 },
+    { "id": "w15", "a": "n13", "b": "n24", "kind": "wall", "t": 0.12 },
+    { "id": "w16", "a": "n24", "b": "n10", "kind": "wall", "t": 0.12 },
+    { "id": "w17", "a": "n24", "b": "n25", "kind": "wall", "t": 0.12 },
+    { "id": "w18", "a": "n14", "b": "n25", "kind": "wall", "t": 0.12 },
+    { "id": "w19", "a": "n25", "b": "n9", "kind": "wall", "t": 0.12 },
+    { "id": "w20", "a": "n14", "b": "n15", "kind": "wall", "t": 0.12 },
+    { "id": "w21", "a": "n2", "b": "n15", "kind": "wall", "t": 0.12 },
+    { "id": "w22", "a": "n15", "b": "n16", "kind": "wall", "t": 0.12 },
+    { "id": "w23", "a": "n16", "b": "n17", "kind": "wall", "t": 0.12 },
+    { "id": "w24", "a": "n17", "b": "n4", "kind": "wall", "t": 0.12 },
+    { "id": "w25", "a": "n18", "b": "n16", "kind": "wall", "t": 0.12 },
+    { "id": "w26", "a": "n19", "b": "n18", "kind": "wall", "t": 0.12 },
+    { "id": "w27", "a": "n19", "b": "n20", "kind": "wall", "t": 0.12 },
+    { "id": "w28", "a": "n20", "b": "n21", "kind": "wall", "t": 0.12 },
+    { "id": "w29", "a": "n18", "b": "n21", "kind": "wall", "t": 0.12 },
+    { "id": "w30", "a": "n21", "b": "n22", "kind": "wall", "t": 0.12 },
+    { "id": "w31", "a": "n22", "b": "n5", "kind": "wall", "t": 0.12 },
+    { "id": "w32", "a": "n17", "b": "n22", "kind": "wall", "t": 0.12 },
+    { "id": "w33", "a": "n21", "b": "n23", "kind": "wall", "t": 0.12 },
+    { "id": "w34", "a": "n23", "b": "n8", "kind": "wall", "t": 0.12 },
+    { "id": "w35", "a": "n23", "b": "n6", "kind": "wall", "t": 0.12 }
+  ],
+  "openings": [
+    {
+      "id": "entry-door",
+      "wall": "w8",
+      "at": 0.75,
+      "w": 0.95,
+      "type": "entry",
+      "hinge": "a",
+      "swing": "right"
+    },
+    { "id": "living-opening", "wall": "w20", "at": 0.85, "w": 1.1, "type": "opening" },
+    { "id": "kitchen-opening", "wall": "w13", "at": 1.5, "w": 1.8, "type": "opening" },
+    {
+      "id": "hall-bath-door",
+      "wall": "w18",
+      "at": 1.35,
+      "w": 0.75,
+      "type": "door",
+      "hinge": "a",
+      "swing": "right"
+    },
+    {
+      "id": "laundry-door",
+      "wall": "w19",
+      "at": 1,
+      "w": 0.75,
+      "type": "door",
+      "hinge": "b",
+      "swing": "left",
+      "louvered": true
+    },
+    {
+      "id": "primary-bedroom-door",
+      "wall": "w22",
+      "at": 0.75,
+      "w": 0.8,
+      "type": "door",
+      "hinge": "a",
+      "swing": "left"
+    },
+    {
+      "id": "primary-bath-door",
+      "wall": "w25",
+      "at": 1.1,
+      "w": 0.75,
+      "type": "door",
+      "hinge": "b",
+      "swing": "right"
+    },
+    {
+      "id": "walk-in-closet-door",
+      "wall": "w24",
+      "at": 0.9,
+      "w": 0.7,
+      "type": "door",
+      "hinge": "a",
+      "swing": "left",
+      "operation": "bifold"
+    },
+    {
+      "id": "bedroom-2-door",
+      "wall": "w34",
+      "at": 0.7,
+      "w": 0.8,
+      "type": "door",
+      "hinge": "a",
+      "swing": "left"
+    },
+    {
+      "id": "bedroom-2-closet-door",
+      "wall": "w35",
+      "at": 2.25,
+      "w": 1.8,
+      "type": "door",
+      "hinge": "a",
+      "swing": "right",
+      "operation": "sliding"
+    },
+    {
+      "id": "living-window-1",
+      "wall": "w1",
+      "at": 1.7,
+      "w": 2,
+      "type": "window",
+      "sill": 0.6,
+      "head": 2.4
+    },
+    {
+      "id": "living-window-2",
+      "wall": "w1",
+      "at": 4.4,
+      "w": 2,
+      "type": "window",
+      "sill": 0.6,
+      "head": 2.4
+    },
+    {
+      "id": "primary-bedroom-window-1",
+      "wall": "w2",
+      "at": 2.4,
+      "w": 1.8,
+      "type": "window",
+      "sill": 0.6,
+      "head": 2.4
+    },
+    {
+      "id": "primary-bedroom-window-2",
+      "wall": "w3",
+      "at": 1.7,
+      "w": 1.5,
+      "type": "window",
+      "sill": 0.6,
+      "head": 2.4
+    },
+    {
+      "id": "bedroom-2-window",
+      "wall": "w6",
+      "at": 1.5,
+      "w": 1.5,
+      "type": "window",
+      "sill": 0.6,
+      "head": 2.4
+    }
+  ],
+  "rooms": [
+    { "id": "living", "name": "Living", "type": "living", "seed": { "x": 2.5, "y": 2.3 } },
+    { "id": "kitchen", "name": "Kitchen", "type": "kitchen", "seed": { "x": 1.5, "y": 7 } },
+    { "id": "hall-bath", "name": "Hall bath", "type": "bath", "seed": { "x": 4, "y": 5.8 } },
+    { "id": "laundry", "name": "Laundry", "type": "laundry", "seed": { "x": 4, "y": 8.2 } },
+    { "id": "hall", "name": "Hall", "type": "hall", "seed": { "x": 5.75, "y": 7.5 } },
+    {
+      "id": "primary-bedroom",
+      "name": "Primary bedroom",
+      "type": "bedroom",
+      "seed": { "x": 8.6, "y": 1.7 }
+    },
+    {
+      "id": "primary-bath",
+      "name": "Primary bath",
+      "type": "bath",
+      "seed": { "x": 8.2, "y": 4.6 }
+    },
+    {
+      "id": "walk-in-closet",
+      "name": "Walk-in closet",
+      "type": "closet",
+      "seed": { "x": 10.1, "y": 4.5 }
+    },
+    {
+      "id": "bedroom-2-closet",
+      "name": "Bedroom 2 closet",
+      "type": "closet",
+      "seed": { "x": 8.75, "y": 6 }
+    },
+    { "id": "bedroom-2", "name": "Bedroom 2", "type": "bedroom", "seed": { "x": 8.75, "y": 7.9 } }
+  ],
+  "fixtures": [
+    { "id": "f1", "type": "counter", "position": { "x": 0.415, "y": 7.2 }, "rotation": 270 },
+    { "id": "f-sink", "type": "sink", "position": { "x": 0.379, "y": 6.9 }, "rotation": 270 },
+    { "id": "f2", "type": "fridge", "position": { "x": 0.525, "y": 8.87 }, "rotation": 270 },
+    { "id": "f3", "type": "tub", "position": { "x": 3.82, "y": 5.04 }, "rotation": 0 },
+    { "id": "f4", "type": "toilet", "position": { "x": 3.41, "y": 6 }, "rotation": 270 },
+    { "id": "f5", "type": "vanity", "position": { "x": 3.66, "y": 6.665 }, "rotation": 180 },
+    { "id": "f6", "type": "washer", "position": { "x": 3.45, "y": 8.9 }, "rotation": 180 },
+    {
+      "id": "f7",
+      "type": "shower",
+      "position": { "x": 8.69, "y": 3.91 },
+      "rotation": 0,
+      "size": { "width": 0.9 }
+    },
+    {
+      "id": "f8",
+      "type": "vanity",
+      "position": { "x": 7.5, "y": 5.265 },
+      "rotation": 180,
+      "size": { "width": 1.5 }
+    },
+    { "id": "f9", "type": "toilet", "position": { "x": 8.8, "y": 5.19 }, "rotation": 180 }
+  ],
+  "notes": {
+    "ceilingHeight": 2.74,
+    "planNorth": 0,
+    "finishes": "Oak plank floors, white walls, tile in both baths"
+  }
+}
