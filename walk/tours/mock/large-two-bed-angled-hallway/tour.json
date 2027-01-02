@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Two bedrooms with a balcony",
+  "layout": "layout.json",
+  "views": [
+    {
+      "exposure": "S",
+      "span": 360,
+      "asset": "views/day.webp",
+      "night": "views/night.webp"
+    }
+  ],
+  "lighting": "bake/lighting.json",
+  "staging": "bake/staging.json"
+}

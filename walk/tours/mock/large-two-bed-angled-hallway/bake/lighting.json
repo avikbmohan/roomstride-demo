@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "fingerprint": "8037f436",
+  "width": 2048,
+  "height": 904,
+  "day": {
+    "asset": "day.png",
+    "scale": 1.4751214981079102
+  },
+  "night": {
+    "asset": "night.png",
+    "scale": 2.003340244293213
+  },
+  "empty": {
+    "day": {
+      "asset": "empty-day.png",
+      "scale": 1.4719650745391846
+    },
+    "night": {
+      "asset": "empty-night.png",
+      "scale": 1.9985920190811157
+    }
+  },
+  "fuller": {
+    "day": {
+      "asset": "fuller/day.png",
+      "scale": 1.5080137252807617
+    },
+    "night": {
+      "asset": "fuller/night.png",
+      "scale": 2.5431101322174072
+    },
+    "empty": {
+      "day": {
+        "asset": "fuller/empty-day.png",
+        "scale": 1.5058200359344482
+      },
+      "night": {
+        "asset": "fuller/empty-night.png",
+        "scale": 2.540252208709717
+      }
+    }
+  }
+}
